@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1",
+    "name": "Item Alpha",
+    "description": "Descrição do Item Alpha",
+    "image": "assets/images/product1.png",
+    "price": 29.99
+  },
+  {
+    "id": "2",
+    "name": "Item Beta",
+    "description": "Descrição do Item Beta",
+    "image": "assets/images/product2.png",
+    "price": 49.99
+  },
+  {
+    "id": "3",
+    "name": "Item Gama",
+    "description": "Descrição do Item Gama",
+    "image": "assets/images/product3.png",
+    "price": 19.99
+  }
+]
+
